@@ -1,0 +1,6 @@
+{
+  "name": "FlowMind",
+  "description": "An AI-first productivity companion that proactively plans, prioritizes, schedules, and adapts user work in real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
